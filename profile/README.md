@@ -15,6 +15,15 @@ This is the experiment lab of [Neuralchemy](https://neuralchemy.in/). Most of it
 with AI writing much of the code. Some projects work, some broke, and some only taught me
 something. They all stay here, including the failures.
 
+## YouTube
+
+A Rapid Alchemy channel is planned, with videos and live streams. The code from them will be
+here: if you watched something being built, this is where you find it. The channel link goes here
+once it is live.
+
+If a project turns into something serious, it moves to my main profile,
+[github.com/m4vic](https://github.com/m4vic).
+
 ## Projects
 
 | Project | What it is | Status |
